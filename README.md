@@ -38,7 +38,7 @@ The electrical network consists of:
 
 ### Network Schematic
 
-![Three-Bus Power Network](figures/Power_Grid_Schematic.png)
+![Three-Bus Power Network](figures/Power_Grid_Schematic_correct.png)
 
 ## System Parameters
 
